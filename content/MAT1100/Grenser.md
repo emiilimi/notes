@@ -99,7 +99,7 @@ $\lim_{ x \to a }f(x)=l\Leftrightarrow \lim_{ x \to a^- }f(x)=l \land \lim_{ x \
 Samme regler for sum av uttrykk og grenseverdier av uttrykk. Såpass likt for følger og funsjoner (det kan man fordøye på egenhånd) 
 Fint å skjønne sånne bevis, men på eksamen må man bare vise at man kan følge reglene i praksis.
 
-
+[[Eksempel konvergens med definison]]
 
 # Regneregler
 Si $\lim_{ x \to a }f(x)=r$ og $\lim_{ x \to a }g(x)=s$
@@ -252,3 +252,4 @@ Gir et språk for å snakke om funksjoner og grenser på en bedre måte.
 ### Eksempler på bruk av alt dette her
 
 
+[[Eksempel konvergens med definison]]

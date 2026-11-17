@@ -35,3 +35,4 @@ $\frac{1}{k(A)} \frac{|\vec{e}|}{|\vec{b}|}\leq\frac{|\vec{y}-\vec{x}|}{\vec{x}}
 I praksis: Dele største og minste egenverdi også regne ut.
 
 
+[[interpolasjon]] (mer om FEIL)

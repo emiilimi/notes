@@ -957,6 +957,14 @@ d) Kan vi med opplysningene over si at $A\vec z = (3,-2,4)$ har *nøyaktig* én 
 
 **12.5** La $A$ være en $m\times n$-matrise med $m < n$, altså færre likninger enn ukjente.
 a) Vis at $A\vec x = \vec 0$ alltid har en løsning $\vec x \neq \vec 0$. *(Hint: hvor mange pivotsøyler kan $A$ høyst ha? Bruk Proposisjon 3.4 i [1].)*
+
+$A$ har søyler $\vec{a}_{1},\vec{a}_{2},\dots \vec{a}_{n}$
+$A\vec{x}=x_{1}\vec{a_{1}}+x_{2}\vec{a_{2}}+\dots+x_{n}\vec{a_{n}}$
+ettersom vi har $n$ vektorer med $m$ komponenter (søylene i $A$), må de være lineært avhengige, og det finnes derfor verdier for $x_{1},\dots x_{n}$ som ikke alle $=0$ 
+Vi har dermed at det finnes en $\vec{x}\neq \vec{0}$ gitt ved $x_{1},x_{2},\dots x_{n}$
+
+Eventuelt $A$ kan da høyst ha $m$ pivotsøyler. Dette betyr at 
+
 b) Vis at hvis $A\vec x = \vec b$ har én løsning, så har den uendelig mange. *(Bruk 12.4.)*
 c) Gausseliminasjon på en $n \times n$-matrise krever omtrent $2n^3/3$ operasjoner (Proposisjon 3.5 i [1]). En datamaskin løser et system med $n = 1000$ på 0,5 sekunder. Omtrent hvor lang tid tar det med $n = 10\,000$? Og hvorfor lønner det seg å løse flere systemer med samme $A$ *samtidig*, slik som i 12.1?
 
