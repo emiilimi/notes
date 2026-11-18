@@ -48,7 +48,7 @@ da er $(f-g)'=0$ altså er $f-g$ en konstant.
 "en funksjon, hvis den har et mimimum i et punkt, så kan den godt ha et minimum i flere punkter ( en konstant funksjon har alle minimum men ikke strengt minimum)"
 
 $f:[a,b]\to \mathbb{R}$ strengt voksende: $x<y\implies f(x)<f(y)$
-Bare voksende: $x\leq y \implies f(x)\geq f(y)$
+Bare voksende: $x\leq y \implies f(x)\leq f(y)$
 
 Hvis $f'(x)\geq 0$ på $(a,b)$ så er $f$ voksende
 om $>0$ så er $f$ strengt voksende
