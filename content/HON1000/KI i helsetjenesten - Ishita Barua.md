@@ -14,7 +14,7 @@ Beregner sannsynlighet for en sekvens av ord, tokens. Dette kan være feil... do
 
 Transkripsjonsverktøy: blir litt feil, om legen ikke har tid til å sjekke grundig, vil det kunne bli feil, ikke fanges opp, 
 Fortune: UK health serive AI tool generated a set of false diagnoese. 
-"dette er en synd" utsetter for diagnostikk ogbehand.ig de ikke skulle hatt: korppslig/mental kostnad, dårlig bruk av ressurser.
+"dette er en synd" utsetter for diagnostikk og behandling de ikke skulle hatt: korppslig/mental kostnad, dårlig bruk av ressurser.
 
 Hallusinasjoner gjør dette vanskelig. Må "gjøre dobbelt opp" - ny byrde å kontrollere egen tekst.
 
@@ -22,14 +22,14 @@ Hallusinasjoner gjør dette vanskelig. Må "gjøre dobbelt opp" - ny byrde å ko
 "soleklare eksempelr for hovrdan dette er problematisk for andre sektorer, innen helse er dette verre"
 
 
-Hva går bra??
+## Hva går bra??
 KI i gullalder nå. Nobelprisdryss. 
 
 AlphaFold.  DeepMind-digresjon: får ikke støtte i europa til forskning, eurpoeere som står bak. 
 AlphaFold er gratis for forskere! kanskje ikkle nå lenger når de flytter da. 
 
 Kreftmedisinkandidat på 30 dager heller en 3-5 år. 
-PandaOmics: hvordan angripe. Alpahafold: stukrut. CHmistry42: genererer molekylet. Balidation in hcc cells (i lab, KI?? ). Uni toronto.
+PandaOmics: hvordan angripe. Alpahafold: stukrut. CHmistry42: genererer molekylet. Validation in hcc cells (i lab, KI?? ). Uni toronto.
 Mennesker er flaskehalsen. RCTs. 
 
 Antibiotika oppdages ved hjelp av KI!
@@ -77,13 +77,13 @@ Klinisk skjønn spares til profesjonelle "erfaring bygget opp over år"
 
 Gevinster:
 beregninger, optimaliseringer: vaskelister, redusere ventelister. 
-Konsentrasjon av vanskelige caser, kjipere arbeidshverdag for radiologene. (samme rapporteers i andre sektorer mener eg)
-Hvordan det tas i bruk har mye og si, større splrsmmål enn bare skaff KI.
+Konsentrasjon av vanskelige caser, kjipere arbeidshverdag for radiologene. (samme rapporteres i andre sektorer mener eg)
+Hvordan det tas i bruk har mye og si, større spørsmål enn bare skaff KI.
 
 Leger opplever å spare 2 timer, sparer i realiteten 14-16 min (RCT). Transkripsjon. 
 Økt trivsel: Mindre papirmølle. 
 
-"Will autonomas AI exceed AI-Aided Physicians as the best medical care?"
+"Will autonomous AI exceed AI-Aided Physicians as the best medical care?"
 Er lege + KI bedre enn KI alene? Ikke alltid. 
 Ikke reell klinisk dimesnjon ennå: noen må mate inn informasjonen. "multiple-choice-oppsett". Kunstig situasjon for det vil være en human-in-the-loop.
 Må tas med klype salt, men det er altså ikke så rett frem. Enkelte tilfeller er KI alene bedre på diagnostikk.
@@ -93,7 +93,7 @@ tredje faktor: menneske er litt biased.
 ## Skrekkscenariene
 Algoritmisk diskriminering obviously. Feildiagnostikk.
 Likebehandling, fairness/equity. Forskjellsbehandling: egen modell for minoriteter? En form for likebehandling. Ulik presisjon avhengig av datagrunnlag. 
-Justering av parametee for åhåndtere algoritmisk diskriminering. Ikke nødvendigvis så enkelt?
+Justering av parametee for å håndtere algoritmisk diskriminering. Ikke nødvendigvis så enkelt?
 
 Hallusinering, har vi allerede vært inne på.
 
@@ -154,7 +154,7 @@ Innkjøpere: republikanere i flertall
 SpaceX flyttet til Texas, som nå er demokratisk flertall. Gjenstår å se etter mellomvalget. spørs om de holder. Pendelen slår litt tilbake, hvem skal tekselskapne please?
 Hvem får definere hva som er politisk nøytralt??? 
 
-**DEI Curveball til oss.** (Denne her var ny og fin!) Under angrep fra Trump. 
+**DEI (Diversity, equity and inclusion) Curveball til oss.** (Denne her var ny og fin!) Under angrep fra Trump. 
 Medisinsk forskning: DEI-politikk? ikke hensyntar det i datamateriale. 
 Setter en lisens på hvordan medisinks datagrunnlag konstrueres. Hva er vektingen?
 
@@ -175,7 +175,14 @@ Er mer nyansert enn som så: få svart/hvitt tilfeller. Nøyaktighet er også et
 
 Human-in-the-loop mister sin mening når KI presterer tilsvarende som ekspertene (/overbevisende nok)?
 
+Virker for meg som at human-in-the-loop mister sin funksjon når KI presterer tilsvarende som eksperter (eller overbevisende nok) – hvorfor skal man tvile på noe som sannsynligvis har rett? (Hvis KI er 96% accurate, og mennesker 80%, men om KI er nede på 70% er menneskelig oversight kanskje mer nyttig. Som leseleksen beskriver, vil slik oversight forutsette andre vilkår en dagens pressede systemer)  
+Savner at dette ses i en større kontekst, for dette gjelder mer enn bare helse. På en side: i krigsteknologi, missildeteksjonssystemer, automatiserte kill-chains er dette kjempeskummelt – avgjørelser går raskt, og våpenkappløpsdynamikker spiller inn.[futureoflife.org/artificial-escalation](https://futureoflife.org/artificial-escalation). (så denne for en stund siden, anbefaler egt ikke( Jeg er redd)) 
+(Denne var interessant: [https://www.technologyreview.com/2026/04/16/1136029/humans-in-the-loop-ai-war-illusion/](https://www.technologyreview.com/2026/04/16/1136029/humans-in-the-loop-ai-war-illusion/)
 
+)
+
+Sliter med å komme opp med et moteskempel: I hvilke situasjoner er det en dårlig ting at valg tas av mennesker? Finnes sikkert eksempler på halvdårlige systemer der KI-avgjørelser ville vært bedre.  
+Så kan man jo også fundere på hva som gjør en jobb meningsfull: her kan autonomi og mestring veie tyngre enn nytteverdien av selve oppgaven – og om KI tar alle avgjørelser, forsvinner det. Om KI kun tar de enkleste? Utbrenthet? (men det bør da kunne endres ). Avhenger av om KI blir bedre enn mennesker til å ta gode valg – som igjen avhenger av hvilket domene vi befinner oss i, og hvilke grenser for intelligens vi vil møte.
 
 
 Ikke nevnt ennå:

@@ -269,7 +269,7 @@ Vandermonde pluss polynomer som søyler med koeffisitenten til nye polynomet.
 Sette sammen flere matriser til en størrematrise. 
 De som har tid og lyst kan lese gjennom det stoffet, ikke så veldig eksamensrelevant.
 
-
+[[Inverse matriser]]
 
 [[GAUSSELIMINASJON]]
 

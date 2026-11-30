@@ -347,3 +347,61 @@ def test_inv_tanh():
 ```
 
 9 To for løkker
+
+
+
+
+# 2024 slutteksamen oppgaver
+1. c: 3 4 0
+2. d
+3. a
+4.  1: no output 2: Feil A 3: Feil B 4: FEIL C 5: no output (listeslicing gjelder frem til indeks 3???) 6: Feil B (typerror fordi ikke konv. til tall)
+5. Ball formula, v0 = 5
+6. ```
+   from math import factorial
+   def exp_approx(x,n):
+	   return(sum[(x**k)/(factorial(k)) for k in range(n+1)])
+	   
+	   
+	def exp_approx_better(x,n)
+		sum=1 #første ledd
+		fact=1
+		xk=1
+		for k in range(1,n+1):	
+			xk*=x
+			fact*=k
+			sum+=(xk)/fact
+		return sum
+		
+	def test_exp_approx():
+		taylor=exp_approx(10,1)
+		assert (taylor-math.exp(1))<10e-4
+		
+		
+   ```
+
+
+Og med det switcher vi til 2021
+n0k10n2k11n4k12n6k13n8k14n10k15n12k16n14k17n16k18n18k19n20k19
+
+1. 20
+slicing inklujderer ikke begge endepunker vel
+		```
+		1. a:0,b:[-1], c: [-.1] d: [[1]] e: [1] f: [[1]], g:0   ```
+
+	3. a 
+	4. 10
+	5. rekkefølge wraaa. gir da (True or False) and True som gir True?. 2 True and ((not False)or True) som gir True. 3. True 4. not false må da gi true, så bare False lagres i listen? Så False? 5. True
+	6. largest value: antar dette betyr største verdi, altså høyeste tall, ikke største absoluttverdi... A: funker ikke B: funker C: funker D: vil ikke gi største verdfi, bare den siste som er større enn den forrige. funker ikke (alltid). E: funker F: funker G: hva betyr dette?  s= f"y=max({x})"  exec(s) I guess ja dette vil fungere? 
+	7. a: no output b: feil A c: feil b d: feil C e: no output (range frem til, ikke til og med)
+	8. def midpoint(f,x0,dx=1e-4):
+		return(((f(x0+dx)-f(x0-dx))/2dx)
+		import numpy as np
+		y = midpoint(lambda x: np.sin(x),np.pi/4)
+	9. def arcsin_approx(x,N):
+		sum=0
+		for n in range(N): 
+			sum+=((factorial(2*n))/(2**2n)(factorial(n))**2)*((x**(2n+1))/2n+1)
+			return(sum)
+		
+		   

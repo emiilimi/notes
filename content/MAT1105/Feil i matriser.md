@@ -12,7 +12,7 @@ om $A$ er ortogonalt diagonaliserbar:  (diagonaliserbar ($A=PDP^{-1}$) og ortogo
 - egenvektorer for forskjellige egenverdier er ortogonale
 - dimensjonen til egenrommet for $\lambda$ er lik multiplisiteten til $\lambda$ som rot i $\det(A-\lambda I)=0$
 Lemma (9.1) Reell, symmetirks, inverterbar ($\lambda=0$ er IKKE egenverdi)
-	- minste egenverdi $|\vec{x}|\leq|A\vec{x}\leq \vec{x}$ største egenverdi
+	- minste egenverdi $\lambda_{0}|\vec{x}|\leq|A\vec{x}\leq \vec{x}\lambda_{n}$ største egenverdi
 
 Relativ feil: $|\frac{(b-a)}{a}|, a,b \in \mathbb{R}$
 for vektorer: $\frac{|\vec{b}-\vec{a}|}{|\vec{a}|}$ 
