@@ -14,7 +14,7 @@ tags: [STK1100, sannsynlighet, oppgaver]
 > | 🔍 | utforskning, uten ett fasitsvar |
 > | ★ | vanskeligere |
 >
-> Fasit og hint: [[STK1100 kap 1 - fasit]]
+> Fasit og hint: [[STK1100 kap 1 - fasit]] · Neste kapittel: [[STK1100 kap 2 - oppgavesett]]
 
 > [!abstract]- Det du trenger fra kapitlet (klikk for å åpne)
 > **Sannsynlighetsrom** $(\Omega, \mathcal{F}, \Pr)$: utfallsrommet (hva *kan* skje), hendelsene (hva vi kan *avgjøre*) og sannsynlighetsmålet.
