@@ -62,6 +62,7 @@ $(x,y)=(x',y')$ hvis og bare hvis $x=x'\cap y=y'$
 Eksempel på mengdebygging med par:
 $C=\{  (x,y) \in \mathbb{R}^{2}:x^{2}+y^{2}=1  \}$ (enhetssirkelen :-) )
 
+kartesisk produkt og sånt.
 
 ### Mengdeteorier 
 Naiv mengdeteori: Tillater mengdebygging av $\{ x:P(x)\}$ P er en egenskap

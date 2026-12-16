@@ -15,6 +15,10 @@ i seg selv? Fra lineære transformasjoner:
 $F(\vec{a}+\vec{b})=F(\vec{a})+F(\vec{b})$
 $c F(\vec{a})=F(c\vec{a})$
 
+og utifra det 
+$F(\vec{0})=\vec{0}$
+
+
 Der $F$ er en lineær transformasjon (eller en matrise:) )ja det blir kinda det samme.
 
 
@@ -34,7 +38,11 @@ Alltid har en løsning: alle rader er pivotrader. Og da siste søyle blir aldri 
 dette er ikke helt trivielt.
 gjør noen oppgaver:)
 
+Subspace - underrom: 
+mengde slik at alle vektorer i mengden kan lineærkombineres og gi en ny vektor som fortsatt er inkludert i mengden. 
 
+Basis: minste sett med vektorer (lineært uavhenige) som kan lineærkombineres for å uttrykke alle vektorer i underrommet. 
+Underrom av dimensjon x har alltid en basis av x vektorer. 
 
 ### Viser linearitet 
 "vanskelig bevis?"
@@ -68,9 +76,6 @@ Finnes en første indeks $k$ er pivotsøyle i $C_{1}$ men ikke i $C_{2}$ (derfor
 
 ## Nullrom, col space etc
 Col span: bildet til lineærtransformasjonen:9
-
-
-
 
 Apparently:
 Kolonnerommet og radrommet har lik dimensjon: lik rang

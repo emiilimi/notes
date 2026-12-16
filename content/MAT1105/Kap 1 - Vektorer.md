@@ -101,7 +101,7 @@ Linjen parametriseres ved $\vec{y(t)}=\vec{x_1} + t(\vec{x_2}-\vec{x_1})$
 Legger til flere tall under kvadratrot. (lengde)
 Skalarprodukt: $\vec{a} \cdot \vec{b}=a_1 b_1 + a_2 b_2 + a_3 b_3 .... a_n b_n$
 
-	$\vec{a}$ og $\vec{b}$ er ortogonale hvis $\vec{a} \cdot \vec{b}=0$
+$\vec{a}$ og $\vec{b}$ er ortogonale hvis $\vec{a} \cdot \vec{b}=0$
 
 ````python
 np.linalg.norm(a)
@@ -119,12 +119,15 @@ For all vectors $\vec{a}, \vec{b}, \vec{c}$ in ℝ 𝑛, and scalars 𝑠, 
 3. 𝐜 ⋅(𝐚 +𝐛) =𝐜 ⋅𝐚 +𝐜 ⋅𝐛 and (𝐚 +𝐛) ⋅𝐜 =𝐚 ⋅𝐜 +𝐛 ⋅𝐜,
 4. (𝑠⁢𝐚) ⋅𝐛 =𝐚 ⋅(𝑠⁢𝐛) =𝑠⁢(𝐚 ⋅𝐛)
 
-
 ## For komplekse tall
 Det blir mer komplisert hahah. 
 
 Lengden til vektor: Setter inn absoluttverditegn fordi vi vil at lengden skal være en positiv størrelse.
 |𝐚|=√|𝑎1|2+|𝑎2|2+⋯+|𝑎𝑛|2,
+
+
+$|\vec{a}|=\sqrt{ |a_{1}|^{2}+|a_{2}|^{2}+\dots+|a_{n}|^{2}}$
+$\vec{a}\cdot \vec{a}=|\vec{a}|^{2}=\vec{a}\cdot \bar{\vec{a}}=\sqrt{ a_{1}\bar{a_{1}}+a_{2}\bar{a_{2}}+\dots+a_{n}\bar{a_{n}} }$
 
 𝐚⋅𝐚=|𝐚|2=𝑎1⁢――𝑎1+⋯+𝑎𝑛⁢―――𝑎𝑛.
 It is clear that [Equation 1.2](https://erasmus-ctm.github.io/linalg-project/book-student/matrixintro/matrixintro.html#eq-skalarproduktdef) will not work for the complex case, as this will not capture the conjugation here. 
@@ -162,7 +165,7 @@ Hvis $\vec{a}$ og $\vec{b}$ er ortogonale så er:
 $|\vec{a}+\vec{b}|^2$ = skalarprodiktet av a + b med seg selv. Ganges ut. Blir null for a x b, også 0 konjugert for b x a. $\overline{0}=0$
 
 
-$|\vec{a}+\vec{b}|^2 = |\vec{a}|^2+|+\vec{b}|^2$
+$|\vec{a}+\vec{b}|^2 = |\vec{a}|^2+|\vec{b}|^2$
 PYTAGORAS, bare generelt for vektorer i alle n
 
 Neste tema: [[Matriser]]
@@ -179,6 +182,8 @@ $\vec{p}=c\cdot \vec{b}$ (Parallelle. ) Ortogonal på $\vec{a}-c\cdot\vec{b}$
 |b|^2 ?
 
 (regneeksempel. OK)
+
+Formel: $proj_{\vec{b}}\vec{a}=\frac{\vec{a}\cdot \vec{b}}{|\vec{b}|^{2}}\vec{b}$
 
 ## så begynner vi med vinkler:)
 $\theta$ er vinkelen mellom $\vec{a}$ og $\vec{b}$

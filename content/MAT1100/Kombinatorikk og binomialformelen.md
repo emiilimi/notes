@@ -39,7 +39,7 @@ $\begin{matrix} m \\  k\end{matrix}=\frac{m!}{(m-k)!(k!)}$
 Antall måter å velge ut $k$ av $m$ objekter, uordnet
 
 ## Sammenheng mellom biomialkoeffisienter
-$\begin{matrix}n+1 \\  i\end{matrix}=\begin{matrix}n \\  i-1\end{matrix}+ \begin{matrix} n \\  i\end{matrix}$
+$\begin{pmatrix}n+1 \\  i\end{pmatrix}=\begin{pmatrix}n \\  i-1\end{pmatrix}+ \begin{pmatrix} n \\  i\end{pmatrix}$
 
 med eller uten Anne (ref KOLA)
 

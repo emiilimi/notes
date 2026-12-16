@@ -385,9 +385,9 @@ Og med det switcher vi til 2021
 n0k10n2k11n4k12n6k13n8k14n10k15n12k16n14k17n16k18n18k19n20k19
 
 1. 20
-slicing inklujderer ikke begge endepunker vel
+slicing inklujderer ikke begge endepunker vel. gir ny liste, ikke bare verdi? 
 		```
-		1. a:0,b:[-1], c: [-.1] d: [[1]] e: [1] f: [[1]], g:0   ```
+		1. a:0,b:[-1], c: [-.1] d: [1] hæ e: [1] f: [[1]], g:0   ```
 
 	3. a 
 	4. 10
@@ -398,10 +398,234 @@ slicing inklujderer ikke begge endepunker vel
 		return(((f(x0+dx)-f(x0-dx))/2dx)
 		import numpy as np
 		y = midpoint(lambda x: np.sin(x),np.pi/4)
+		## Eller 
+		def f(x):
+			return np.sin(x)
+		y = midpoint(f,(np.pi)/4)
 	9. def arcsin_approx(x,N):
 		sum=0
 		for n in range(N): 
 			sum+=((factorial(2*n))/(2**2n)(factorial(n))**2)*((x**(2n+1))/2n+1)
 			return(sum)
+	x=0
+	print("N          approx          error")
+	for n in range(1,21):
+		print(f"{n}{arcsin_approx(x,n):20.3f} {abs((asin(x)-arcsin_approx(x,n)):20.3f}"}) #+formatering da
 		
-		   
+	10.
+		class RandomGenerator():
+			def __init__(self,seed,m,a,b):
+				self.seed=seed
+				self.m=m
+				self.a=a
+				self.b=b
+			def __call__(self,n):
+				res=[]
+				x=self.seed
+				for i in range(n):
+					x=(a*x + b)%m
+					res.append(x/(m-1))
+				return res
+			def __str__(self):
+				return f"{self.seed},{self.m},{self.a}, {self.b}"
+		
+		rand = RandomGenerator
+		(seed=0.01, m=2**16+1, a=75, b=74) x = rand(50)
+	11
+	def read_DNA(filename):
+		with open (filename) as fil:
+			st=""
+			for line in fil:
+				try:
+					line.remove(" ") #funker dette?
+					st+=st(line[1::])
+				except Exception: #er det lov? except blank?
+						parts=line.split(" ") #Vil denne fjerne triple mellomrom?line.split() gjør, men ikkedenne.  
+							for part in parts:
+								try:
+									part=int(part)
+								except ValueError:
+									if not(part==" " or part=="  "): 
+										st+=part
+			return st
+	def find_CG(dna):
+		pos=[i for i in range(len(dna)-1) if dna[i]=="C" and dna[i+1]=="G"]
+	def test_find_CG():
+		dna1="TATACG"
+		dna2="CGCGCG"
+		e1=[4]
+		e2=[0,2,4]
+		assert (find_CG(dna1)==e1)
+		assert(find_CG(dna2)==e2)
+
+	def longest_CG_repitition(dna):
+		ma=0
+		count=0
+		pos=find_CG(dna)
+		for i in range(len(pos)-1)
+			if pos[i]+2==pos[i+1]:
+				count+=1
+			else:
+				ma=max(ma,count)
+				count=0
+		return max(count,ma)
+	12.
+	def secant(f,x0,x1,N):
+		x=np.zeros(N)
+		fx=np.zeros(N)
+		x[0],x[1]=x0,x1
+		fx[0],fx[1]=f(x0),f(x1)
+		for n in range(2,N+1):
+			x[n]=(f(x[n-1])*(x[n-2]) - f(x[n-2])*(x[n-1]))/(f(x[n-1])-f(x[n-2]))
+			f[n]=f(x[n])
+		return x[-1] #funker dette for arrays?
+	def secant_tol(f,x0,x1,eps,Nmax):
+		x=np.zeros(N)
+		fx=np.zeros(N)
+		x[0],x[1]=x0,x1
+		fx[0],fx[1]=f(x0),f(x1)
+		n=2
+		while n<=Nmax and f(n-1)>eps:
+			x[n]=(f(x[n-1])*(x[n-2]) - f(x[n-2])*(x[n-1]))/(f(x[n-1])-f(x[n-2]))
+			f[n]=f(x[n])
+		return x[n]
+	13.
+	def func(u,t):
+		x,y,z=u[0],u[1],u[2]
+			dx=
+	def Lorenz(x0=0,y0=2,z0=0,a=4,b=16,c=0.5,T=100,N=500): #legger inn initalverdiene for b) håper det er greit. 
+		delta=T/(N-1) #eller t[1]-t[0], skal gi samme
+		t=np.linspace(T,N)
+		model=RungeKutta4(lambda u: [a*(u[1]-u[0]),b*u[0]-u[1]-u[0]*u[2],u[0]*u[1]-c*u[2]])
+		model.set_initial_condition([x0,y0,z0]):
+		u, t = model.solve(t)
+		x,y,z=u[:0],u[:1],u[:3]
+		return (t,x,y,z)
+
+	def plot()
+		t,x,y,z=Lorenz()
+		import matplotlip.pyplot as plt
+		plt.figure(1)
+		plt.plot(t,x,color="purple", label="x(t)")
+		plt.plot(t,y,color="pink", label="y(t)")
+		plt.plot(t,z,color="lilac", label="z(t)") #håper fargene er godkjent
+		plt.legend()
+		plt.show()
+
+	#C DENNE ER KUL!
+			plt.figure(1)
+			xver=[]
+			# x0values=np.linspace(100,0,0.01) #100 verdier, begynn på 0, hopp med 0.1 feil syntaks? ja
+			x0values=np.linspace(0.01,100) #til 0.01, 100 verdier?
+			for n in tvalues: #gir dette hundre verdier?? kunne også brukt noe random numbers
+				t,x,y,z=Lorenz(x0=n, N=500)
+				xver.append(x)
+				plt.plot(tvalues,x)
+			plt.show()
+				
+				
+14
+```Python
+class Game:
+	def __init__(self):
+		with open "start.txt" as fil:
+			lines=fil.readlines()
+			N=int(lines[0])
+			self.board=np.zeros((self.N,self.N),"int") #trengs ikke for N er allerede int?
+			for i in range(1,N+1): #resterende linjer
+				#typ, row, col = lines[i].split(",") #gir liste går det fint?
+				# eller line=lines[i].split(",")
+				#typ=int(line[0])
+				line=lines[i].split(",")
+				self.board[int(line[1]),int(line[2])]=int(line[0])
+				
+	def insideBoard(self,itr):
+		for it in itr: 	
+			if not(it <= self.N and it >= 0):
+				return False
+		return True
+	
+	def checkPieces(self,typ,row0,col0,row1,col1):	
+		if (self.board[row0,col0]==typ) and (self.board[row1,col1]==0):##vil denne gi errors dersom man prøver å indeksere utenfor self.board?
+				return True
+		return False
+				
+			
+	def move1(self,row0,col0,row1,col1):
+		if insideBoard(row0) and insideboard(row1) and insideboard(col0) and insideboard(col1):
+			if checkPieces(1,row0,col0,row1,col1):
+				if (abs(row0-row1)+abs(col0-col1))<=1:
+					self.board[row0,col0]=0
+					self.board[row1,col1]=1
+				
+	def move2(self,row0,col0,row1,col1):
+		if insideBoard(row0) and insideboard(row1) and insideboard(col0) and insideboard(col1):
+			if checkPieces(2,row0,col0,row1,col1):
+				if (abs(row0-row1)==2) and (abs(col0-col1)==1) or ((abs(col0-col1)==2) and abs(row0-row1)==1):
+					self.board[row0,col0]=0
+					self.board[row1,col1]=2
+```
+
+15. v
+```Python
+def Bspline0(t,p,x):
+	if t<x[p] or t>x[p+1]:
+		return 0
+	elif x[p]<t and t<x[p+1]:
+		return(1/(x[p+1]-x[p]))
+	else: #gitt antagelser i oppgaven
+		return (1/(2*(x[p+1]-x[p])))
+		
+		
+	def Bspline(t,k,p,x):
+		if k==0:
+			return(Bspline0(t,p,x))
+		else:
+			xp=x[p]
+			xpk1=x[p+k+1]
+			prevp=Bspline(t,k-1,p,x)
+			prevp1=Bspline(t,k-1,p+1,x)
+			return ((t-xp)*prev+(xpk1-t)*prevp1)/(xpk1-xp)
+			
+			
+			
+			
+			
+			
+			
+			
+			
+	## oppgage 11 2025 slutteksamen
+	def read_city_file(filename):
+		landdict={}
+		
+		with open(filename) as fil:
+			for line in fil:
+				city,country,population=line.split(;)
+				if country in landdict:
+					landdict[country][city]=population
+				else:
+					x={city:population}
+					landdict[country]=x
+		return landdict
+	def write_city_file(country_dict,filename):
+		with open (filename,"w") as fil:
+			for country, cities in countrydict.items():
+				for city, population in cities.items():
+					fil.write(f"{city};{country};{population}\n")
+					
+	def filter_cities(country_dict, min_pop):
+		nydict={}
+		 for country, cities in countrydict.items():
+				for city, population in cities.items():
+					if population<min_pop:
+						if country in nydict:
+							landdict[country][city]=population
+						else:
+							x={city:population}
+							nydict[country]=x
+		return nydict
+``
+
+
+

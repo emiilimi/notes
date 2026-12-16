@@ -73,7 +73,7 @@ Sannhetstabell:
 | S   | S   | S             |     |
 
 *Sannhetsverdi er uavhengig av veien mellom P og Q...*
-*"Alle synes dette er rart*
+*"Alle synes dette er rart*"
 Farris, men bare på torsdager osv. 
 
 Men hva er negasjonen av implikasjon? implikasjon: $\neg P\lor Q$
